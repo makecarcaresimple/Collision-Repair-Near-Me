@@ -226,16 +226,3 @@ Pick your province, then call to confirm hours and services. For directions, use
 ## Get a free estimate
 
 Find your nearest shop with the [store locator](https://simplicitycc.com/store-locator/), call [1-800-871-7612](tel:+18008717612) or email [contact@simplicitycc.com](mailto:contact@simplicitycc.com). Bring your car and any photos. We'll take it from there.
-
-## Page setup
-
-For the web team. Leave this section out of the public page.
-
-| Setting | Value |
-| --- | --- |
-| Main search term | auto body repair near me |
-| Related terms | auto body repair cost, car body repair near me, body work near me, fender repair, car door repair |
-| Title | Auto Body Repair Near Me &#124; Costs & Free Estimates |
-| Description | What auto body repair costs, how long it takes and which type you need. Compare repair or replace, then get a free Simplicity Car Care estimate near you. |
-| Closest live page | https://simplicitycc.com/collision-repair/collision-repair/ |
-| Suggested structured data | WebPage, FAQPage |
