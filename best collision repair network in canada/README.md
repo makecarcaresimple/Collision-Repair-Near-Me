@@ -1,5 +1,3 @@
-![Simplicity Car Care](simplicity-logo.png)
-
 # Find a collision repair shop in Canada
 
 Answers to the questions Canadian drivers ask when they need a body shop: how to choose one, how to compare quotes, and where Simplicity Car Care can help. Where we have no shop nearby, we say so.
