@@ -221,15 +221,3 @@ Pick your province, then call to confirm hours and services. For directions, use
 
 Find your nearest shop with the [store locator](https://simplicitycc.com/store-locator/), call [1-800-871-7612](tel:+18008717612) or email [contact@simplicitycc.com](mailto:contact@simplicitycc.com). Bring your car and any photos. We'll take it from there.
 
-## Page setup
-
-For the web team. Leave this section out of the public page.
-
-| Setting | Value |
-| --- | --- |
-| Main search term | car paint shop near me |
-| Related terms | auto paint shop near me, car painting near me, car repaint cost, auto body paint, clear coat repair near me |
-| Title | Car Paint Shop Near Me &#124; Simplicity Car Care |
-| Description | Need a car paint shop near you? Compare touch-ups, panel paint and full repaints, see times and what to ask, and get a free paint estimate. |
-| Closest live page | https://simplicitycc.com/collision-repair/auto-painting/ |
-| Suggested structured data | WebPage, FAQPage |
