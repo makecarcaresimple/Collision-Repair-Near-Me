@@ -217,16 +217,3 @@ Pick your province, then call to confirm hours and services. For directions, use
 ## Get a free estimate
 
 Find your nearest shop with the [store locator](https://simplicitycc.com/store-locator/), call [1-800-871-7612](tel:+18008717612) or email [contact@simplicitycc.com](mailto:contact@simplicitycc.com). Bring your car and any photos. We'll take it from there.
-
-## Page setup
-
-For the web team. Leave this section out of the public page.
-
-| Setting | Value |
-| --- | --- |
-| Main search term | car scratch repair |
-| Related terms | scratch repair near me, car scratch repair cost, keyed car repair, deep scratch repair, paint scratch removal |
-| Title | Car Scratch Repair &#124; Cost & Options &#124; Simplicity |
-| Description | Find out if your car scratch needs polish, touch-up or paint. See costs, DIY limits and rust risks, then get a free Simplicity Car Care estimate. |
-| Closest live page | https://simplicitycc.com/collision-repair/auto-painting/ |
-| Suggested structured data | WebPage, FAQPage |
