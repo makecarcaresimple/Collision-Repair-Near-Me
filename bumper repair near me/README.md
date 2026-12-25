@@ -207,16 +207,3 @@ Pick your province, then call to confirm hours and services. For directions, use
 ## Get a free estimate
 
 Find your nearest shop with the [store locator](https://simplicitycc.com/store-locator/), call [1-800-871-7612](tel:+18008717612) or email [contact@simplicitycc.com](mailto:contact@simplicitycc.com). Bring your car and any photos. We'll take it from there.
-
-## Page setup
-
-For the web team. Leave this section out of the public page.
-
-| Setting | Value |
-| --- | --- |
-| Main search term | bumper repair near me |
-| Related terms | bumper repair cost, cracked bumper repair, bumper replacement near me, bumper scratch repair, bumper paint |
-| Title | Bumper Repair Near Me &#124; Free Estimate &#124; Simplicity |
-| Description | Cracked, scuffed or hanging bumper? Learn when bumper repair works, what it costs and why sensors matter. Free estimates at Simplicity Car Care. |
-| Closest live page | https://simplicitycc.com/collision-repair/collision-repair/ |
-| Suggested structured data | WebPage, FAQPage |
