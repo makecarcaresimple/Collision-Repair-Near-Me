@@ -1,4 +1,4 @@
-# Simplicity Car Care customer FAQ
+# Collision Repair Frequently Asked Questions in Canada
 
 ## Table of contents
 
