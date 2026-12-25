@@ -211,16 +211,3 @@ Pick your province, then call to confirm hours and services. For directions, use
 ## Get a free estimate
 
 Find your nearest shop with the [store locator](https://simplicitycc.com/store-locator/), call [1-800-871-7612](tel:+18008717612) or email [contact@simplicitycc.com](mailto:contact@simplicitycc.com). Bring your car and any photos. We'll take it from there.
-
-## Page setup
-
-For the web team. Leave this section out of the public page.
-
-| Setting | Value |
-| --- | --- |
-| Main search term | body shop near me |
-| Related terms | car body shop near me, body shops near me, vehicle body shop, body shop open Saturday |
-| Title | Body Shop Near Me &#124; Free Estimates &#124; Simplicity Car Care |
-| Description | Looking for a car body shop near you? See what a body shop fixes, what it doesn't, what to bring and which Simplicity Car Care shop to call. |
-| Closest live page | https://simplicitycc.com/simplicity-car-care/ |
-| Suggested structured data | WebPage, FAQPage |
