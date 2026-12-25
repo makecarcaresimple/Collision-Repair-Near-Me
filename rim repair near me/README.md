@@ -229,16 +229,3 @@ Pick your province, then call to confirm hours and services. For directions, use
 ## Get a free estimate
 
 Find your nearest shop with the [store locator](https://simplicitycc.com/store-locator/), call [1-800-871-7612](tel:+18008717612) or email [contact@simplicitycc.com](mailto:contact@simplicitycc.com). Bring your car and any photos. We'll take it from there.
-
-## Page setup
-
-For the web team. Leave this section out of the public page.
-
-| Setting | Value |
-| --- | --- |
-| Main search term | rim repair near me |
-| Related terms | wheel repair near me, bent rim repair, curb rash repair, alloy wheel repair, rim straightening, cracked rim repair |
-| Title | Rim Repair Near Me &#124; Wheel Repair &#124; Simplicity |
-| Description | Curb rash, bent rim or slow leak? See which wheels can be repaired safely, how long it takes and where to get a free wheel assessment near you. |
-| Closest live page | https://simplicitycc.com/collision-repair/wheel-repair/ |
-| Suggested structured data | WebPage, FAQPage |
