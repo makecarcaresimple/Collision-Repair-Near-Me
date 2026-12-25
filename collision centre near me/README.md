@@ -229,16 +229,3 @@ Pick your province, then call to confirm hours and services. For directions, use
 ## Get a free estimate
 
 Find your nearest shop with the [store locator](https://simplicitycc.com/store-locator/), call [1-800-871-7612](tel:+18008717612) or email [contact@simplicitycc.com](mailto:contact@simplicitycc.com). Bring your car and any photos. We'll take it from there.
-
-## Page setup
-
-For the web team. Leave this section out of the public page.
-
-| Setting | Value |
-| --- | --- |
-| Main search term | collision centre near me |
-| Related terms | collision center near me, collision centers, auto collision centre, dealership collision repair center |
-| Title | Collision Centre Near Me &#124; Simplicity Car Care Canada |
-| Description | Find a collision centre near you for major damage, frame repair, towing help and insurance claims. Free estimates at 100+ Canadian locations. |
-| Closest live page | https://simplicitycc.com/auto-collision-center-locations/ |
-| Suggested structured data | WebPage, FAQPage |
