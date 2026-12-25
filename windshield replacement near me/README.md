@@ -213,16 +213,3 @@ Pick your province, then call to confirm hours and services. For directions, use
 ## Get a free estimate
 
 Find your nearest shop with the [store locator](https://simplicitycc.com/store-locator/), call [1-800-871-7612](tel:+18008717612) or email [contact@simplicitycc.com](mailto:contact@simplicitycc.com). Bring your car and any photos. We'll take it from there.
-
-## Page setup
-
-For the web team. Leave this section out of the public page.
-
-| Setting | Value |
-| --- | --- |
-| Main search term | windshield replacement near me |
-| Related terms | windshield repair near me, auto glass near me, rock chip repair, windshield replacement cost Canada, ADAS calibration |
-| Title | Windshield Replacement Near Me &#124; Simplicity Car Care |
-| Description | Chip or crack? See when a windshield can be repaired, what replacement costs in Canada and why cameras need calibration. Free assessment near you. |
-| Closest live page | https://simplicitycc.com/collision-repair/glass-repair/ |
-| Suggested structured data | WebPage, FAQPage |
